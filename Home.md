@@ -16,6 +16,7 @@ Objectives:
  - Search engine provides the answer in natural English
 
 Milestone: 
+https://github.com/Jaehh1987/HeyCharlie/wiki/Milestone
 
 |Milestone No.|Date|Goals|
 |---------------|------|-------|
