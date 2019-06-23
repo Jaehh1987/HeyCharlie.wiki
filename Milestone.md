@@ -1,6 +1,6 @@
 Milestone 1:
 
-dfdf
+Goal: Build Android chat bot app that provides chat feed view where user can send messages and see the history. As user sends a message, chat bot AI will give answer like human.
 
 |Weeks|Date|Jay|Su|
 |:-----:|-----------|---|---|
