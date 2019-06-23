@@ -20,9 +20,9 @@ https://github.com/Jaehh1987/HeyCharlie/wiki/Milestone
 
 |Milestone No.|Date|Goals|
 |---------------|------|-------|
-|Milestone 1.|Jun - Aug 2019|  |
-|Milestone 2.|Sep - Dec 2019|  |
-|Milestone 3.|Jan - Apr 2020|  |
+|Milestone 1.|Jun - Aug 2019|Provide basic interface (ask & history) / Chat bot for general talk|
+|Milestone 2.|Sep - Dec 2019|Provide additional functions (search & api) / restaurant search chat bot|
+|Milestone 3.|Jan - Apr 2020|Build own database / Integration|
 
 Built with:
 1. Client: Android Application
