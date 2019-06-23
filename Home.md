@@ -1,6 +1,6 @@
 Welcome to the HeyCharlie wiki!
 
-# HeyCharlie [I don't know where to eat, Charlies!]
+# HeyCharlie [I don't know where to eat, Charlie!]
 Hey Charlies is an Android chat-bot application to ask where to eat. As the app starts, a chat feed view that user can search restaurants info and see the search history is presented. User can search with plain English and the app perceives what user wants using natural language processing methodology. Search results are displayed in the chat room in natural language which includes links to the google map. 
 
 Objectives:
