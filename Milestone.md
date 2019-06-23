@@ -3,7 +3,7 @@ Milestone 1:
 Goal: Build Android chat bot app that provides chat feed view where user can send messages and see the history. As user sends a message, chat bot AI will give answer like human.
 
 |Sprint|Weeks|Date|Jay|Su|
-|------|:-----:|-----------|---|---|
+|:----:|:-----:|:---------:|---|---|
 |1|0 |19-06-09|Plan and launch the project|<--|
 |1|1 |19-06-16|Research on how to organize the project structure and which framework to use| Research on the basic Chat-bot|
 |1|2 |19-06-23|Set up the basic project structure based on the framework| Take Introduction To NLP in Coursera (1/2) |
