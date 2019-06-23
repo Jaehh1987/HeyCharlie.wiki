@@ -5,6 +5,8 @@ Android chat-bot application to ask where to eat
 
 Title: I don't know where to eat, Charlies! (fat cat)
 
+https://github.com/Jaehh1987/HeyCharlie/wiki/Test-New-page
+
 Objectives:
 1. Android Application
  - Android chat bot application providing restaurants information
